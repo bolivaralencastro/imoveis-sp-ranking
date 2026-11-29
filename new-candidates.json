@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-29T14:57:16.882Z",
+  "scraped_at": "2026-11-29T23:40:01.532Z",
   "criteria": {
     "minBedrooms": 2,
     "maxRent": 9000,
@@ -51,9 +51,118 @@
       "Rua Cuba"
     ]
   },
-  "total_candidates_checked": 17,
-  "total_passed": 0,
+  "total_candidates_checked": 28,
+  "total_passed": 1,
   "total_failed": 0,
-  "homes": [],
+  "homes": [
+    {
+      "id": "893429241",
+      "title": "QuintoAndar 893429241",
+      "neighborhood": "Vila Olímpia",
+      "street": "Rua Quatá",
+      "url": "https://www.quintoandar.com.br/imovel/893429241/alugar/apartamento-2-quartos-vila-olimpia-sao-paulo",
+      "rent": 3680,
+      "condo": 1270,
+      "iptu": 235,
+      "area": 64,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": false,
+      "features": {
+        "balcony": true,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": false,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": false,
+        "gym": true,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": true
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 0.79,
+      "lat": -23.5960948,
+      "lng": -46.682307,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-183.55701339768947IMG2359.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-804.5533528368525IMG2362.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-18.640394486648894IMG2363.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-329.1660096229382IMG2364.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-141.4263790586089IMG2365.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-732.783857349662IMG2366.jpg",
+          "subtitle": "Varanda da Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-91.02942385333456IMG2367.jpg",
+          "subtitle": "Varanda da Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-262.0475114689378IMG2368.jpg",
+          "subtitle": "Vista",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-791.3240422213039IMG2369.jpg",
+          "subtitle": "Vista",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-375.08878058378804IMG2372.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-581.9242620028361IMG2373.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/893429241-548.2830068826046IMG2374.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        }
+      ],
+      "notes": "",
+      "preferredStreet": true,
+      "preferredStreetName": "Rua Quatá"
+    }
+  ],
   "failed_ids": []
 }
