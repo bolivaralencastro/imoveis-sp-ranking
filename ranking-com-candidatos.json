@@ -83368,6 +83368,114 @@
       "notes": "",
       "preferredStreet": true,
       "preferredStreetName": "Rua Quatá"
+    },
+    {
+      "id": "895069308",
+      "title": "QuintoAndar 895069308",
+      "neighborhood": "Vila Olímpia",
+      "street": "Rua Coliseu",
+      "url": "https://www.quintoandar.com.br/imovel/895069308/alugar/apartamento-2-quartos-vila-olimpia-sao-paulo",
+      "rent": 3200,
+      "condo": 300,
+      "iptu": 0,
+      "area": 65,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parking": 0,
+      "acceptsPets": true,
+      "furnished": false,
+      "features": {
+        "balcony": true,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": false,
+        "box": false,
+        "bedroomCabinets": false,
+        "bathroomCabinets": false,
+        "kitchenCabinets": false,
+        "pool": false,
+        "gym": false,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": true
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 0.97,
+      "lat": -23.5931654,
+      "lng": -46.690507,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-3.2370417869490575IMG9251.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-240.9017037932607IMG9250.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-933.1374830350121IMG9252.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-791.1716599041494IMG9253.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-412.21624304305925IMG9246.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-119.70647136322266IMG9247.jpg",
+          "subtitle": "Sacada",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-108.15114248786828IMG9248.jpg",
+          "subtitle": "Sacada",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-690.5756849715727IMG9249.jpg",
+          "subtitle": "Vista da Sacada",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-82.77960447442622IMG9276.jpg",
+          "subtitle": "Corredor",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-609.1775736226192IMG9260.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-765.2199103744465IMG9264.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895069308-286.0924350106021IMG9263.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        }
+      ],
+      "notes": "Apartamento para aluguel com 2 quartos e varanda. Ideal para quem busca conforto e praticidades.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
     }
   ],
   "weights": {
@@ -83383,5 +83491,5 @@
     "condition": 5,
     "lightNoise": 2
   },
-  "updated_at": "2026-11-29T23:40:01.605Z"
+  "updated_at": "2026-11-30T18:12:53.657Z"
 }
