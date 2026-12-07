@@ -85508,6 +85508,114 @@
       "notes": "",
       "preferredStreet": false,
       "preferredStreetName": ""
+    },
+    {
+      "id": "895844320",
+      "title": "QuintoAndar 895844320",
+      "neighborhood": "Itaim Bibi",
+      "street": "Rua da Mata",
+      "url": "https://www.quintoandar.com.br/imovel/895844320/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
+      "rent": 6100,
+      "condo": 1783,
+      "iptu": 367,
+      "area": 90,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": false,
+      "features": {
+        "balcony": true,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": true,
+        "gasShower": true,
+        "box": true,
+        "bedroomCabinets": false,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": true,
+        "gym": true,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": true,
+        "sauna": true,
+        "doorman24h": true,
+        "accessibleParking": true
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.21,
+      "lat": -23.5797259,
+      "lng": -46.6758853,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-108.52256093511414IMG7042.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-932.646595008585IMG7043.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-894.3330712285393IMG7044.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-629.8437804751707IMG7045.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-96.75546405288038IMG7046.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-524.8654574675297IMG7047.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-889.1089318784359IMG7048.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-130.55986598289925IMG7049.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-870.234859412032IMG7050.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-693.4274930752923IMG7051.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-617.0134204164019IMG7052.jpg",
+          "subtitle": "Varanda",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895844320-246.18921545410876IMG7053.jpg",
+          "subtitle": "Varanda",
+          "cover": false
+        }
+      ],
+      "notes": "Apartamento de 90 m² com dois quartos e dois banheiros. O condomínio conta com academia.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
     }
   ],
   "weights": {
@@ -85523,5 +85631,5 @@
     "condition": 5,
     "lightNoise": 2
   },
-  "updated_at": "2026-12-06T15:08:08.611Z"
+  "updated_at": "2026-12-07T18:19:44.622Z"
 }
