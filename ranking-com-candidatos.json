@@ -85940,6 +85940,546 @@
       "notes": "Apartamento com dois quartos e varanda na Vila Olímpia, com animais de estimação permitidos, para alugar.",
       "preferredStreet": false,
       "preferredStreetName": ""
+    },
+    {
+      "id": "893453484",
+      "title": "QuintoAndar 893453484",
+      "neighborhood": "Vila Olímpia",
+      "street": "Rua Doutor Ivo Define Frasca",
+      "url": "https://www.quintoandar.com.br/imovel/893453484/alugar/apartamento-2-quartos-vila-olimpia-sao-paulo",
+      "rent": 4900,
+      "condo": 1333,
+      "iptu": 247,
+      "area": 75,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": true,
+      "features": {
+        "balcony": true,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": true,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": false,
+        "gym": false,
+        "partyRoom": false,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": false
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 0.94,
+      "lat": -23.5935415,
+      "lng": -46.674301,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-364.617819115270661S3.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-428.03060926564841S1.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-531.64018208744181S2.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-90.000070367294971S4.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-814.85611805342071S5.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-89.529441222565681S6.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-922.62701130979441S7.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-552.00110470529281S8.jpg",
+          "subtitle": "Varanda",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-993.25862856530761S9.jpg",
+          "subtitle": "Varanda",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-641.54979253434031S10.jpg",
+          "subtitle": "Varanda",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-24.808943759614511S11.jpg",
+          "subtitle": "Varanda",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893453484-685.12796352640212Corredor1.jpg",
+          "subtitle": "Corredor para os quartos",
+          "cover": false
+        }
+      ],
+      "notes": "Apartamento mobiliado para alugar na Vila Olímpia, 2 quartos, varanda, aceita pets.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
+    },
+    {
+      "id": "894466380",
+      "title": "QuintoAndar 894466380",
+      "neighborhood": "Vila Olímpia",
+      "street": "Rua Casa do Ator",
+      "url": "https://www.quintoandar.com.br/imovel/894466380/alugar/apartamento-2-quartos-vila-olimpia-sao-paulo",
+      "rent": 3852,
+      "condo": 980,
+      "iptu": 125,
+      "area": 56,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": false,
+      "features": {
+        "balcony": true,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": false,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": false,
+        "gym": false,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": true,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": true
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.27,
+      "lat": -23.5996531,
+      "lng": -46.677529,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-49.78356092619129SanGeroges.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-942.9143790975793SanGeroges2.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-952.168909929189SanGeroges5.jpg",
+          "subtitle": "Sacada",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-682.7957396909491SanGeroges6.jpg",
+          "subtitle": "Sacada",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-486.70437587338824SanGeroges3.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-527.9465954988309SanGeroges4.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-452.10406074405296SanGeroges7.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-355.0549104801092SanGeroges8.jpg",
+          "subtitle": "Corredor",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-957.6066318567315SanGeroges9.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-542.3906231337429SanGeroges10.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-443.1459986996389SanGeroges11.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original894466380-407.0177184647412SanGeroges12.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        }
+      ],
+      "notes": "",
+      "preferredStreet": false,
+      "preferredStreetName": ""
+    },
+    {
+      "id": "895769257",
+      "title": "QuintoAndar 895769257",
+      "neighborhood": "Vila Nova Conceição",
+      "street": "Avenida Santo Amaro",
+      "url": "https://www.quintoandar.com.br/imovel/895769257/alugar/apartamento-2-quartos-vila-nova-conceicao-sao-paulo",
+      "rent": 6748,
+      "condo": 1155,
+      "iptu": 60,
+      "area": 108,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "parking": 0,
+      "acceptsPets": true,
+      "furnished": true,
+      "features": {
+        "balcony": false,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": true,
+        "gasShower": false,
+        "box": false,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": false,
+        "gym": false,
+        "partyRoom": false,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": true
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.02,
+      "lat": -23.5912471,
+      "lng": -46.6724365,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-582.8511083984516cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-687f799a-8913-4144-91dc-0042de7f3e36.jpg",
+          "subtitle": "",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-415.81456269277396cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-dc68acee-868f-4c96-a23a-6ea43259b66a.jpg",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-0.9610364072382138cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-ff9bf832-a293-4a8d-823e-95428fde2e18.jpg",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-907.1646743730988cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-0f74100f-cd92-4d24-b20d-0b50b50b88fd.jpg",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-479.4574140338056cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-b0c146a2-8b07-401f-a200-afd129a7ddf0.jpg",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-251.61594453116766cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-5bb6de91-2a2f-4f97-9142-7a3e8dadf0c8.jpg",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-382.3060854514071cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-91b45052-8343-4ca7-be7a-ef94e96eab3d.jpg",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-561.5319331363955cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-eed7e996-e944-4f3a-b075-9b1245f6f958.jpg",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-278.8851202320528cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-49cf1309-4cf3-4961-8e61-d5b45489e3be.jpg",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-67.87185230494752cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-9d259963-1f27-4166-9e6f-585b30e57536.jpg",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-905.2910610310965cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-b2932e34-fca7-48f8-ba77-534453e0d66b.jpg",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895769257-590.4410852704942cec8a38c-e0d8-406e-93a3-807c096cdefb-LEAD3P-b36f370d-737a-40d8-b882-4a60f6262576.jpg",
+          "subtitle": "",
+          "cover": false
+        }
+      ],
+      "notes": "Na Vila Nova Conceição, este apartamento mobiliado reúne dois quartos e dois banheiros. A composição residencial combina a tipologia do imóvel com a mobília e os ambientes que formam a unidade. O conjunto apresenta uma configuração com quartos e banheiros em um apartamento mobiliado, situado no bairro Vila Nova Conceição. A mobília integra a composição residencial, enquanto os dois quartos e os dois banheiros definem os ambientes presentes no imóvel.\n\nO perfil do apartamento reúne esses elementos em uma única unidade residencial. A combinação da mobília com os ambientes de quarto e banheiro caracteriza a configuração do imóvel, que fica na Vila Nova Conceição. Com dois quartos e dois banheiros, a unidade mantém uma apresentação direta, com os atributos reunidos no mesmo apartamento.",
+      "preferredStreet": true,
+      "preferredStreetName": "Avenida Santo Amaro"
+    },
+    {
+      "id": "895171794",
+      "title": "QuintoAndar 895171794",
+      "neighborhood": "Vila Olímpia",
+      "street": "Av. Dr. Cardoso de Melo 146 - Vila Olímpia São Paulo - Sp Brasil",
+      "url": "https://www.quintoandar.com.br/imovel/895171794/alugar/apartamento-2-quartos-vila-olimpia-sao-paulo",
+      "rent": 5000,
+      "condo": 1665,
+      "iptu": 192,
+      "area": 66,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": true,
+      "features": {
+        "balcony": true,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": true,
+        "gasShower": true,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": false,
+        "gym": false,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": true
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.63,
+      "lat": -23.6024979,
+      "lng": -46.675841,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-791.9086709089561IMG6670.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-844.3274421323559IMG6671.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-544.5436607882629IMG6672.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-636.5954444808337IMG6673.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-518.8489208470762IMG6674.jpg",
+          "subtitle": "Varanda",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-970.8127201570111IMG6675.jpg",
+          "subtitle": "Varanda",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-194.7459955862908IMG6676.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-261.5785025468319IMG6677.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-870.7473292945432IMG6678.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-935.20809545912IMG6679.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-97.26773155360956IMG6680.jpg",
+          "subtitle": "Quarto Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895171794-376.4927474815114IMG6681.jpg",
+          "subtitle": "Quarto Suíte",
+          "cover": false
+        }
+      ],
+      "notes": "Aluguel de apartamento mobiliado na Vila Olímpia, 2 quartos, varanda, closet, aceita pets.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
+    },
+    {
+      "id": "895213423",
+      "title": "QuintoAndar 895213423",
+      "neighborhood": "Vila Olímpia",
+      "street": "Rua Professor Vahia de Abreu",
+      "url": "https://www.quintoandar.com.br/imovel/895213423/alugar/apartamento-2-quartos-vila-olimpia-sao-paulo",
+      "rent": 6800,
+      "condo": 900,
+      "iptu": 283,
+      "area": 63,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": true,
+      "features": {
+        "balcony": true,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": true,
+        "gasShower": true,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": true,
+        "gym": true,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": true,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": false
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.76,
+      "lat": -23.6038108,
+      "lng": -46.676169,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-828.4712096005476IMG6154.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-334.3576599630905IMG6150.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-832.5899588591411IMG6152.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-937.382264275183IMG6155.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-349.78503564324836IMG6156.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-343.1397132296844IMG6158.jpg",
+          "subtitle": "Vista",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-933.1719416005924IMG6161.jpg",
+          "subtitle": "Suíte ",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-695.9512325106591IMG6162.jpg",
+          "subtitle": "Suíte ",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-348.45817054908537IMG6159.jpg",
+          "subtitle": "Suíte ",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-372.4344733438947IMG6160.jpg",
+          "subtitle": "Suíte ",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-534.6090507301544IMG6163.jpg",
+          "subtitle": "Banheiro da Suíte ",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895213423-71.71800209131007IMG6164.jpg",
+          "subtitle": "Banheiro da Suíte ",
+          "cover": false
+        }
+      ],
+      "notes": "Alugar apartamento mobiliado com 2 quartos e piscina no condomínio.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
     }
   ],
   "weights": {
@@ -85955,5 +86495,5 @@
     "condition": 5,
     "lightNoise": 2
   },
-  "updated_at": "2026-12-08T09:38:11.335Z"
+  "updated_at": "2026-12-08T23:01:44.595Z"
 }
