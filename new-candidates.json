@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-11T13:25:46.353Z",
+  "scraped_at": "2026-12-12T09:09:51.234Z",
   "criteria": {
     "minBedrooms": 2,
     "maxRent": 9000,
@@ -51,40 +51,148 @@
       "Rua Cuba"
     ]
   },
-  "total_candidates_checked": 77,
-  "total_passed": 2,
+  "total_candidates_checked": 96,
+  "total_passed": 3,
   "total_failed": 0,
   "homes": [
     {
-      "id": "894434170",
-      "title": "QuintoAndar 894434170",
-      "neighborhood": "Vila Olímpia",
-      "street": "Rua Gomes de Carvalho",
-      "url": "https://www.quintoandar.com.br/imovel/894434170/alugar/apartamento-3-quartos-vila-olimpia-sao-paulo",
-      "rent": 7100,
-      "condo": 1550,
-      "iptu": 334,
-      "area": 90,
-      "bedrooms": 3,
-      "bathrooms": 3,
-      "parking": 1,
+      "id": "895241451",
+      "title": "QuintoAndar 895241451",
+      "neighborhood": "Itaim Bibi",
+      "street": "Rua Jesuíno Arruda",
+      "url": "https://www.quintoandar.com.br/imovel/895241451/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
+      "rent": 4650,
+      "condo": 2300,
+      "iptu": 375,
+      "area": 71,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parking": 2,
       "acceptsPets": true,
-      "furnished": true,
+      "furnished": false,
       "features": {
         "balcony": true,
         "gourmetBalcony": false,
         "privatePool": false,
-        "airConditioning": false,
+        "airConditioning": true,
         "gasShower": true,
         "box": true,
         "bedroomCabinets": true,
-        "bathroomCabinets": false,
+        "bathroomCabinets": true,
         "kitchenCabinets": true,
         "pool": true,
         "gym": true,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": true,
+        "doorman24h": true,
+        "accessibleParking": true
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 0.88,
+      "lat": -23.5823555,
+      "lng": -46.6773602,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-739.8366354523927IMG3528.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-793.5661411476341IMG3529.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-840.7870874016874IMG3530.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-379.6696488729778IMG3531.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-878.7184408692509IMG3532.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-979.749696619832IMG3533.jpg",
+          "subtitle": "Varanda da Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-275.9984427555814IMG3540.jpg",
+          "subtitle": "Escada",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-221.18142305734844IMG3541.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-438.528081705329IMG3542.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-689.2912763859822IMG3544.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-630.5790977127494IMG3545.jpg",
+          "subtitle": "Quarto 2",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895241451-842.654371971948IMG3546.jpg",
+          "subtitle": "Quarto 2",
+          "cover": false
+        }
+      ],
+      "notes": "Localizado no charmoso bairro do Itaim Bibi, este apartamento é uma excelente oportunidade para quem busca conforto e praticidades urbanas. Com uma área de 71 metros quadrados, o imóvel oferece um espaço bem distribuído, ideal para acomodar uma família ou um casal que valoriza espaço. O apartamento conta com dois dormitórios, proporcionando privacidade e conforto aos moradores. Além disso, possui um banheiro bem equipado, garantindo praticidades no dia a dia. \n\nO condomínio oferece uma piscina, um diferencial que proporciona momentos de lazer e relaxamento sem precisar sair de casa. A localização é outro ponto forte deste imóvel, pois está próximo a diversas áreas verdes, como o Parque do Povo, a Praça Gastão Vidigal e a Praça Adolfo Bloch, ideais para atividades ao ar livre, caminhadas e momentos de descontração. \n\nO Itaim Bibi é conhecido por sua infraestrutura completa, com fácil acesso a serviços, comércio variado e opções de lazer. Este apartamento é uma excelente escolha para quem deseja viver em um dos bairros mais desejados de São Paulo, combinando conforto, lazer e uma localização privilegiada.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
+    },
+    {
+      "id": "893686839",
+      "title": "QuintoAndar 893686839",
+      "neighborhood": "Itaim Bibi",
+      "street": "Rua Itacema",
+      "url": "https://www.quintoandar.com.br/imovel/893686839/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
+      "rent": 3930,
+      "condo": 1174,
+      "iptu": 206,
+      "area": 84,
+      "bedrooms": 2,
+      "bathrooms": 3,
+      "parking": 1,
+      "acceptsPets": false,
+      "furnished": false,
+      "features": {
+        "balcony": false,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": false,
+        "box": true,
+        "bedroomCabinets": false,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": true,
+        "gym": false,
         "partyRoom": false,
         "gameRoom": false,
-        "grill": true,
+        "grill": false,
         "playground": false,
         "sauna": false,
         "doorman24h": true,
@@ -94,95 +202,95 @@
       "safety": 5,
       "condition": 5,
       "lightNoise": 5,
-      "targetDistanceKm": 1.05,
-      "lat": -23.5984176,
-      "lng": -46.6825059,
+      "targetDistanceKm": 1.32,
+      "lat": -23.5799252,
+      "lng": -46.6737752,
       "photos": [
         {
-          "url": "https://www.quintoandar.com.br/img/med/original894434170-856.9564338867494IMG6944.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-269.17912289631386imgnzs5481.jpg",
           "subtitle": "Sala",
           "cover": true
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original894434170-459.3085229529436IMG6945.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-409.0959139561353imgnzs5482.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original894434170-380.3109891075893IMG6946.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-665.583667904183imgnzs5483.jpg",
+          "subtitle": "Vista Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-454.3195880900094imgnzs5484.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original894434170-971.0685906350913IMG6948.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-40.20975128919291imgnzs5485.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original894434170-701.9603507214811IMG6949.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-443.3316689593653imgnzs5486.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original894434170-139.7678186857595IMG6950.jpg",
-          "subtitle": "Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-159.1261103570153imgnzs5487.jpg",
+          "subtitle": "Lavabo",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/894434170-167.1394802054731IMG6951.jpg",
-          "subtitle": "Varanda da Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-507.66107220180226imgnzs5490.jpg",
+          "subtitle": "Suíte 1",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original894434170-849.4884589482335IMG6952.jpg",
-          "subtitle": "Varanda da Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-266.40106991715595imgnzs5491.jpg",
+          "subtitle": "Suíte 1",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original894434170-604.5659842424217IMG6953.jpg",
-          "subtitle": "Varanda da Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-434.91499810756994imgnzs5492.jpg",
+          "subtitle": "Suíte 1",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original894434170-895.7232359314845IMG6955.jpg",
-          "subtitle": "Vista",
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-703.1599591334965imgnzs5493.jpg",
+          "subtitle": "Banheiro Suíte 1",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original894434170-888.7447259349726IMG6960.jpg",
-          "subtitle": "Quarto 1",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original894434170-175.03889505264715IMG6961.jpg",
-          "subtitle": "Quarto 1",
+          "url": "https://www.quintoandar.com.br/img/med/original893686839-598.7258241814841imgnzs5494.jpg",
+          "subtitle": "Banheiro Suíte 1",
           "cover": false
         }
       ],
-      "notes": "Apartamento mobiliado para alugar na Vila Olímpia, com 3 quartos, 1 suíte e varanda.",
+      "notes": "",
       "preferredStreet": false,
       "preferredStreetName": ""
     },
     {
-      "id": "895927148",
-      "title": "QuintoAndar 895927148",
-      "neighborhood": "Vila Olímpia",
-      "street": "Avenida Doutor Cardoso de Melo",
-      "url": "https://www.quintoandar.com.br/imovel/895927148/alugar/apartamento-2-quartos-vila-olimpia-sao-paulo",
-      "rent": 4700,
-      "condo": 1280,
-      "iptu": 140,
-      "area": 60,
-      "bedrooms": 2,
-      "bathrooms": 2,
+      "id": "895706304",
+      "title": "QuintoAndar 895706304",
+      "neighborhood": "Itaim Bibi",
+      "street": "Rua Heinrich Hertz",
+      "url": "https://www.quintoandar.com.br/imovel/895706304/alugar/apartamento-3-quartos-itaim-bibi-sao-paulo",
+      "rent": 4300,
+      "condo": 1585,
+      "iptu": 577,
+      "area": 110,
+      "bedrooms": 3,
+      "bathrooms": 3,
       "parking": 1,
       "acceptsPets": true,
-      "furnished": false,
+      "furnished": true,
       "features": {
         "balcony": true,
         "gourmetBalcony": false,
         "privatePool": false,
-        "airConditioning": false,
+        "airConditioning": true,
         "gasShower": true,
         "box": true,
         "bedroomCabinets": true,
@@ -196,78 +304,78 @@
         "playground": true,
         "sauna": false,
         "doorman24h": true,
-        "accessibleParking": true
+        "accessibleParking": false
       },
       "transit": 5,
       "safety": 5,
       "condition": 5,
       "lightNoise": 5,
-      "targetDistanceKm": 1.09,
-      "lat": -23.5986708,
-      "lng": -46.683821,
+      "targetDistanceKm": 2.65,
+      "lat": -23.6095415,
+      "lng": -46.69537,
       "photos": [
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-356.07097218052263CardosodeAlmeida106022.jpg",
-          "subtitle": "Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-488.38263339619665c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-5d4944c0-5fff-402f-a554-6dc6e6dfab70.jpg",
+          "subtitle": "",
           "cover": true
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-785.454173355943CardosodeAlmeida10609.jpg",
-          "subtitle": "Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-803.00124158972485c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-4d983022-02e6-4ce9-9c64-f29535f09ebb.jpg",
+          "subtitle": "",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-710.330476312513CardosodeAlmeida106034.jpg",
-          "subtitle": "Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-842.91478985599625c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-46748504-7ae6-4081-8d43-1a06f0c92ce7.jpg",
+          "subtitle": "",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-44.06821025502783CardosodeAlmeida106025.jpg",
-          "subtitle": "Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-550.57970390891435c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-7f87e1f9-d31c-48c2-bcec-4155cf64a983.jpg",
+          "subtitle": "",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-918.2067678798472CardosodeAlmeida106036.jpg",
-          "subtitle": "Varanda da Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-485.26403958884415c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-0d368eff-f08e-4f31-902a-b5a3309abcae.jpg",
+          "subtitle": "",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-803.2102373401729CardosodeAlmeida106037.jpg",
-          "subtitle": "Vista da Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-103.752572077007065c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-3eb8a888-1420-4b3e-8533-31c0806cc0a1.jpg",
+          "subtitle": "",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-572.2235492399228CardosodeAlmeida106011.jpg",
-          "subtitle": "Quarto",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-551.65290924769445c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-4945677e-56ed-4775-9b99-8fe10ce19265.jpg",
+          "subtitle": "",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-11.849045655771938CardosodeAlmeida10603.jpg",
-          "subtitle": "Quarto",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-463.93822925764855c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-34d2e3c2-b0fb-4a0d-83c7-7861027ce160.jpg",
+          "subtitle": "",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-218.6540603217293CardosodeAlmeida106028.jpg",
-          "subtitle": "Quarto",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-326.700499320430545c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-83e0f607-8067-45e7-a658-55c7f74b5b5d.jpg",
+          "subtitle": "",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-155.27162456795085CardosodeAlmeida106031.jpg",
-          "subtitle": "Vista do Quarto",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-174.416804302871985c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-2f0c4968-1056-4f90-8dc8-9de59f316dd9.jpg",
+          "subtitle": "",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-161.71873933069293CardosodeAlmeida106015.jpg",
-          "subtitle": "Suíte",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-911.39258227395185c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-6e592eca-344e-4a90-a9c9-c9079af7d143.jpg",
+          "subtitle": "",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895927148-252.97207697764802CardosodeAlmeida106035.jpg",
-          "subtitle": "Suíte",
+          "url": "https://www.quintoandar.com.br/img/med/original895706304-17.6387071283239375c063a87-a6e9-499a-b989-c0893416c141-LEAD3P-20b20a33-63b7-4412-96b9-c18f3bf59561.jpg",
+          "subtitle": "",
           "cover": false
         }
       ],
-      "notes": "Apartamento de 2 quartos na Vila Olímpia para alugar, com piscina no condomínio e animais de estimação permitidos.",
+      "notes": "",
       "preferredStreet": false,
       "preferredStreetName": ""
     }
