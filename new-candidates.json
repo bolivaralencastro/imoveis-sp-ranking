@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T08:22:41.144Z",
+  "scraped_at": "2026-12-16T20:45:54.485Z",
   "criteria": {
     "minBedrooms": 2,
     "maxRent": 9000,
@@ -51,20 +51,20 @@
       "Rua Cuba"
     ]
   },
-  "total_candidates_checked": 89,
-  "total_passed": 3,
-  "total_failed": 0,
+  "total_candidates_checked": 74,
+  "total_passed": 1,
+  "total_failed": 1,
   "homes": [
     {
-      "id": "895159395",
-      "title": "QuintoAndar 895159395",
+      "id": "895914258",
+      "title": "QuintoAndar 895914258",
       "neighborhood": "Itaim Bibi",
-      "street": "Rua Fiandeiras",
-      "url": "https://www.quintoandar.com.br/imovel/895159395/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
-      "rent": 6300,
-      "condo": 1271,
-      "iptu": 268,
-      "area": 101,
+      "street": "Rua Doutor Renato Paes de Barros",
+      "url": "https://www.quintoandar.com.br/imovel/895914258/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
+      "rent": 5250,
+      "condo": 1600,
+      "iptu": 417,
+      "area": 102,
       "bedrooms": 2,
       "bathrooms": 2,
       "parking": 1,
@@ -75,227 +75,11 @@
         "gourmetBalcony": false,
         "privatePool": false,
         "airConditioning": false,
-        "gasShower": false,
-        "box": true,
-        "bedroomCabinets": false,
-        "bathroomCabinets": false,
-        "kitchenCabinets": false,
-        "pool": false,
-        "gym": false,
-        "partyRoom": false,
-        "gameRoom": false,
-        "grill": false,
-        "playground": false,
-        "sauna": false,
-        "doorman24h": true,
-        "accessibleParking": false
-      },
-      "transit": 5,
-      "safety": 5,
-      "condition": 5,
-      "lightNoise": 5,
-      "targetDistanceKm": 1.15,
-      "lat": -23.5968155,
-      "lng": -46.6747839,
-      "photos": [
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-903.2932451388974enhancedvpx60shtgdrgc0ct4xhre35a8r.jpg",
-          "subtitle": "",
-          "cover": true
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-854.9251551506695enhancedgnxbn9vsrxrgc0ct4xgsyab424.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-401.2024104836078enhanced2dmpmb3m45rge0ct4xg8a0ce4g.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-363.5661376018482enhanced2gcefk6465rga0ct4xh925ha0r.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-821.3884070432225enhanced4s19k747tnrga0ct4xhr6rfbwc.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-329.51264561623407enhanced523c9cf589rg80ct4xf80e87gm.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-596.3917077771207enhanceda0hdjwddr1rgc0ct4xhvdpy23w.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-262.5655749062111enhancedc1dpgb70d1rgc0ct4xft99rzs4.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-655.1153349916099enhancedc6r5bg0b85rgc0ct4xgs4mnyvg.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-287.5992032573466enhancedcqet53nyxnrga0ct4xfbxrxqqw.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-778.1501795220278enhancedf4q1gc6hydrg80ct4xgbh49658.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895159395-58.48795641314075enhancedj1v63d8pe1rg80ct4xhrax7eeg.jpg",
-          "subtitle": "",
-          "cover": false
-        }
-      ],
-      "notes": "Apartamento para alugar com 2 quartos.",
-      "preferredStreet": false,
-      "preferredStreetName": ""
-    },
-    {
-      "id": "895909554",
-      "title": "QuintoAndar 895909554",
-      "neighborhood": "Itaim Bibi",
-      "street": "Rua Fiandeiras",
-      "url": "https://www.quintoandar.com.br/imovel/895909554/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
-      "rent": 5000,
-      "condo": 1450,
-      "iptu": 10,
-      "area": 65,
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "parking": 1,
-      "acceptsPets": true,
-      "furnished": true,
-      "features": {
-        "balcony": true,
-        "gourmetBalcony": true,
-        "privatePool": true,
-        "airConditioning": true,
         "gasShower": true,
         "box": true,
-        "bedroomCabinets": true,
+        "bedroomCabinets": false,
         "bathroomCabinets": true,
         "kitchenCabinets": true,
-        "pool": true,
-        "gym": true,
-        "partyRoom": true,
-        "gameRoom": false,
-        "grill": true,
-        "playground": false,
-        "sauna": false,
-        "doorman24h": true,
-        "accessibleParking": false
-      },
-      "transit": 5,
-      "safety": 5,
-      "condition": 5,
-      "lightNoise": 5,
-      "targetDistanceKm": 1.15,
-      "lat": -23.5968155,
-      "lng": -46.6747839,
-      "photos": [
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-286.66819304139744ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-558c816d-470d-485b-b330-c1e886ebeac5.jpg",
-          "subtitle": "",
-          "cover": true
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-242.8515115099632ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-60fe4ce2-56d6-484b-a6d1-2a272dcdbe31.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-921.5644460887692ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-fcc41648-a4f2-475f-86aa-b7ed225ddee4.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-15.087122448071533ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-6bd54c67-bd0d-48db-8643-5a5947d017c6.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-429.0347076306127ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-56a3e006-05d3-4052-879c-b1ddf2a9d7b4.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-264.5346074209048ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-ed4b67ee-77cf-46c4-97a6-56ef61b3a8de.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-619.4270878406762ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-4f3e858f-73bb-4323-b5cf-fbc4adc83272.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-681.2996921800183ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-f7427cb3-8d76-43ce-99b8-c7d5027ad229.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-18.631660005507754ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-13eae8f2-cc6a-4440-b65d-dce33db59c3a.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-482.6289463848049ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-a76e7b5c-951e-42b0-ac43-2116446f20b1.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-692.237374475812ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-f47abcc2-628c-4795-875a-140d6bfe67aa.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895909554-420.361236136114ce38a615-48a0-4292-a4ce-c2df2c6aacd6-LEAD3P-77e948b2-8933-4457-9636-3aed0aa289c5.jpg",
-          "subtitle": "",
-          "cover": false
-        }
-      ],
-      "notes": "",
-      "preferredStreet": false,
-      "preferredStreetName": ""
-    },
-    {
-      "id": "895158567",
-      "title": "QuintoAndar 895158567",
-      "neighborhood": "Vila Olímpia",
-      "street": "Rua Alvorada",
-      "url": "https://www.quintoandar.com.br/imovel/895158567/alugar/apartamento-2-quartos-vila-olimpia-sao-paulo",
-      "rent": 4600,
-      "condo": 1200,
-      "iptu": 400,
-      "area": 80,
-      "bedrooms": 2,
-      "bathrooms": 3,
-      "parking": 0,
-      "acceptsPets": false,
-      "furnished": false,
-      "features": {
-        "balcony": false,
-        "gourmetBalcony": false,
-        "privatePool": false,
-        "airConditioning": false,
-        "gasShower": false,
-        "box": false,
-        "bedroomCabinets": false,
-        "bathroomCabinets": false,
-        "kitchenCabinets": false,
         "pool": false,
         "gym": false,
         "partyRoom": false,
@@ -304,81 +88,83 @@
         "playground": false,
         "sauna": false,
         "doorman24h": true,
-        "accessibleParking": false
+        "accessibleParking": true
       },
       "transit": 5,
       "safety": 5,
       "condition": 5,
       "lightNoise": 5,
-      "targetDistanceKm": 1.92,
-      "lat": -23.6053182,
-      "lng": -46.6759695,
+      "targetDistanceKm": 1.23,
+      "lat": -23.5800233,
+      "lng": -46.6751327,
       "photos": [
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-728.2862339137077enhanceddaz6p4cnasrgc0ct4zb8vc94yr.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-450.6460857094945IMG1560HDR.jpg",
+          "subtitle": "Sala",
           "cover": true
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-526.554419596384enhanced1ta5ev3ht5rg80ct4zbaqrw1sc.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-378.4963934604765IMG1566.jpg",
+          "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-614.086807864746enhanced11qs1q9sn1rgc0ct4zba9ypk6c.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-973.7042974078558IMG1568.jpg",
+          "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-56.485150094815914enhancedsqsv8v8m89rge0ct4zbvbnc8cw.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-317.47720664916403IMG1569.jpg",
+          "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-583.9815504515032enhancedepp2dn9qs9rga0ct4zbtf006p4.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-941.6567823559659IMG1570.jpg",
+          "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-463.3943482042174enhancedcpxpdk6bz5rga0ct4zbahjfj4g.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-945.458572920596IMG1571.jpg",
+          "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-21.592414437380025enhancedcggq8xedz1rg80ct50dbz510hr.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-215.94806129347677IMG1572.jpg",
+          "subtitle": "Cozinha",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-769.8244924305881enhancedp6x378bvmsrga0ct50dva5xns0.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-628.9700305211485IMG1573.jpg",
+          "subtitle": "Cozinha",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-52.78998558979819enhancedat7rk659zxrg80ct50db3wpqcg.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-253.9016784294431IMG1574.jpg",
+          "subtitle": "Cozinha",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-105.60226628017821enhanced4fankpzjqxrga0ct4zbawawmf4.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-432.4361669738552IMG1576.jpg",
+          "subtitle": "Cozinha",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-806.4510433379937enhancedp24xfaw4a9rge0ct50d9h7x10g.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-169.04687097465964IMG1577.jpg",
+          "subtitle": "Cozinha",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895158567-852.3723353785327enhancedpyrctv0t3nrgc0ct50dt0axebw.jpg",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original895914258-468.8077951965631IMG1578.jpg",
+          "subtitle": "Cozinha",
           "cover": false
         }
       ],
-      "notes": "Alugar apartamento na Vila Olímpia, 2 quartos.",
+      "notes": "Apartamento de dois quartos, com o Hospital Sancta Maggiore nas proximidades. A localização também reúne a Praça Adolfo Bloch, a Praça Gastão Vidigal e a Praça Pereira Coutinho.",
       "preferredStreet": false,
       "preferredStreetName": ""
     }
   ],
-  "failed_ids": []
+  "failed_ids": [
+    "895925971"
+  ]
 }
