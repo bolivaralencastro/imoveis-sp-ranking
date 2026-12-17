@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T20:45:54.485Z",
+  "scraped_at": "2026-12-17T04:29:43.201Z",
   "criteria": {
     "minBedrooms": 2,
     "maxRent": 9000,
@@ -51,24 +51,24 @@
       "Rua Cuba"
     ]
   },
-  "total_candidates_checked": 74,
-  "total_passed": 1,
+  "total_candidates_checked": 88,
+  "total_passed": 2,
   "total_failed": 1,
   "homes": [
     {
-      "id": "895914258",
-      "title": "QuintoAndar 895914258",
-      "neighborhood": "Itaim Bibi",
-      "street": "Rua Doutor Renato Paes de Barros",
-      "url": "https://www.quintoandar.com.br/imovel/895914258/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
-      "rent": 5250,
-      "condo": 1600,
-      "iptu": 417,
-      "area": 102,
-      "bedrooms": 2,
+      "id": "892837101",
+      "title": "QuintoAndar 892837101",
+      "neighborhood": "Vila Olímpia",
+      "street": "Rua Gomes de Carvalho",
+      "url": "https://www.quintoandar.com.br/imovel/892837101/alugar/apartamento-3-quartos-vila-olimpia-sao-paulo",
+      "rent": 5500,
+      "condo": 1700,
+      "iptu": 392,
+      "area": 80,
+      "bedrooms": 3,
       "bathrooms": 2,
       "parking": 1,
-      "acceptsPets": false,
+      "acceptsPets": true,
       "furnished": false,
       "features": {
         "balcony": false,
@@ -77,15 +77,123 @@
         "airConditioning": false,
         "gasShower": true,
         "box": true,
-        "bedroomCabinets": false,
+        "bedroomCabinets": true,
         "bathroomCabinets": true,
         "kitchenCabinets": true,
-        "pool": false,
-        "gym": false,
-        "partyRoom": false,
+        "pool": true,
+        "gym": true,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": true,
+        "playground": true,
+        "sauna": true,
+        "doorman24h": true,
+        "accessibleParking": false
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.02,
+      "lat": -23.5982039,
+      "lng": -46.6822671,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-807.5669172640152DSC0354.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-814.624240384166DSC0352.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-541.0690823278889DSC0353.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-609.2274912608519DSC0355.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-905.097322701661DSC0356.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-421.11777456296386DSC0357.jpg",
+          "subtitle": "Varanda",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-339.53183912863204DSC0358.jpg",
+          "subtitle": "Vista da Varanda",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-674.2581357116092DSC0359.jpg",
+          "subtitle": "Banheiro",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-913.2795970509807DSC0360.jpg",
+          "subtitle": "Banheiro",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-708.0037184417268DSC0361.jpg",
+          "subtitle": "Banheiro",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-415.8475525502653DSC0363.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892837101-219.94762658428945DSC0364.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        }
+      ],
+      "notes": "Apartamento para aluguel com três quartos, academia no condomínio e permissão para animais de estimação.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
+    },
+    {
+      "id": "895937093",
+      "title": "QuintoAndar 895937093",
+      "neighborhood": "Itaim Bibi",
+      "street": "Rua Itacema",
+      "url": "https://www.quintoandar.com.br/imovel/895937093/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
+      "rent": 5500,
+      "condo": 1433,
+      "iptu": 297,
+      "area": 105,
+      "bedrooms": 2,
+      "bathrooms": 3,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": false,
+      "features": {
+        "balcony": false,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": true,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": false,
+        "kitchenCabinets": true,
+        "pool": true,
+        "gym": true,
+        "partyRoom": true,
         "gameRoom": false,
         "grill": false,
-        "playground": false,
+        "playground": true,
         "sauna": false,
         "doorman24h": true,
         "accessibleParking": true
@@ -94,77 +202,77 @@
       "safety": 5,
       "condition": 5,
       "lightNoise": 5,
-      "targetDistanceKm": 1.23,
-      "lat": -23.5800233,
-      "lng": -46.6751327,
+      "targetDistanceKm": 1.41,
+      "lat": -23.5796018,
+      "lng": -46.6728878,
       "photos": [
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-450.6460857094945IMG1560HDR.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-564.8010260330894IMG3612HDR.jpg",
           "subtitle": "Sala",
           "cover": true
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-378.4963934604765IMG1566.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-192.25715845845582IMG3615.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-973.7042974078558IMG1568.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-872.4269891094417IMG3619.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-317.47720664916403IMG1569.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-180.7397740196557IMG3621.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-941.6567823559659IMG1570.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-581.9447208165269IMG3616HDR.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-945.458572920596IMG1571.jpg",
-          "subtitle": "Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-947.0851234796971IMG3632.jpg",
+          "subtitle": "Suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-215.94806129347677IMG1572.jpg",
-          "subtitle": "Cozinha",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-801.374955548207IMG3633.jpg",
+          "subtitle": "Suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-628.9700305211485IMG1573.jpg",
-          "subtitle": "Cozinha",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-837.5470443934394IMG3634.jpg",
+          "subtitle": "Suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-253.9016784294431IMG1574.jpg",
-          "subtitle": "Cozinha",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-945.708689529651IMG3635.jpg",
+          "subtitle": "Suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-432.4361669738552IMG1576.jpg",
-          "subtitle": "Cozinha",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-930.7804233166722IMG3636.jpg",
+          "subtitle": "Banheiro da Suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-169.04687097465964IMG1577.jpg",
-          "subtitle": "Cozinha",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-20.344185948602878IMG3637.jpg",
+          "subtitle": "Banheiro da Suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895914258-468.8077951965631IMG1578.jpg",
-          "subtitle": "Cozinha",
+          "url": "https://www.quintoandar.com.br/img/med/original895937093-783.7792013489667IMG3638.jpg",
+          "subtitle": "Banheiro da Suíte",
           "cover": false
         }
       ],
-      "notes": "Apartamento de dois quartos, com o Hospital Sancta Maggiore nas proximidades. A localização também reúne a Praça Adolfo Bloch, a Praça Gastão Vidigal e a Praça Pereira Coutinho.",
+      "notes": "Apartamento para aluguel no Itaim Bibi, com 2 quartos, piscina no condomínio e animais de estimação permitidos.",
       "preferredStreet": false,
       "preferredStreetName": ""
     }
   ],
   "failed_ids": [
-    "895925971"
+    "895933384"
   ]
 }
