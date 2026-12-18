@@ -89396,6 +89396,114 @@
       "notes": "Este apartamento na Vila Olímpia tem 100 metros quadrados, três quartos, dois banheiros e uma vaga de estacionamento.\n\nEntre os pontos próximos estão a Praça Pereira Coutinho, o Parque do Povo e o Shopping Vila Olímpia.",
       "preferredStreet": false,
       "preferredStreetName": ""
+    },
+    {
+      "id": "893287636",
+      "title": "QuintoAndar 893287636",
+      "neighborhood": "Itaim Bibi",
+      "street": "Rua Tabapuã",
+      "url": "https://www.quintoandar.com.br/imovel/893287636/alugar/apartamento-3-quartos-itaim-bibi-sao-paulo",
+      "rent": 6560,
+      "condo": 1200,
+      "iptu": 192,
+      "area": 90,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": false,
+      "features": {
+        "balcony": false,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": true,
+        "gasShower": true,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": false,
+        "gym": false,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": false
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.28,
+      "lat": -23.5820406,
+      "lng": -46.6720599,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-413.3118764874122IMGM09140.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-791.305289258917IMGM0968.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-422.50456704422425IMGM0970.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-18.00232641755295IMGM0972.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-133.8982049569829IMGM0974.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-579.4289218912918IMGM09137.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-389.9321367560692IMGM0977.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-481.7709384716663IMGM09138.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-707.7768760178277IMGM0967.jpg",
+          "subtitle": "Vista Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-424.61650563158383IMGM09136.jpg",
+          "subtitle": "Corredor Quartos",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-548.4605176080156IMGM0991.jpg",
+          "subtitle": "Lavabo",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893287636-958.6085026639677IMGM0993.jpg",
+          "subtitle": "Lavabo",
+          "cover": false
+        }
+      ],
+      "notes": "",
+      "preferredStreet": false,
+      "preferredStreetName": ""
     }
   ],
   "weights": {
@@ -89411,5 +89519,5 @@
     "condition": 5,
     "lightNoise": 2
   },
-  "updated_at": "2026-12-17T21:46:51.586Z"
+  "updated_at": "2026-12-18T21:38:11.116Z"
 }
