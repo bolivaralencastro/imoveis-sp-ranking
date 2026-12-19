@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-18T21:38:11.037Z",
+  "scraped_at": "2026-12-19T03:41:55.433Z",
   "criteria": {
     "minBedrooms": 2,
     "maxRent": 9000,
@@ -51,22 +51,130 @@
       "Rua Cuba"
     ]
   },
-  "total_candidates_checked": 40,
-  "total_passed": 1,
+  "total_candidates_checked": 53,
+  "total_passed": 4,
   "total_failed": 0,
   "homes": [
     {
-      "id": "893287636",
-      "title": "QuintoAndar 893287636",
-      "neighborhood": "Itaim Bibi",
-      "street": "Rua Tabapuã",
-      "url": "https://www.quintoandar.com.br/imovel/893287636/alugar/apartamento-3-quartos-itaim-bibi-sao-paulo",
-      "rent": 6560,
-      "condo": 1200,
-      "iptu": 192,
-      "area": 90,
+      "id": "895922582",
+      "title": "QuintoAndar 895922582",
+      "neighborhood": "Vila Olímpia",
+      "street": "Rua Casa do Ator",
+      "url": "https://www.quintoandar.com.br/imovel/895922582/alugar/casa-3-quartos-vila-olimpia-sao-paulo",
+      "rent": 5000,
+      "condo": 0,
+      "iptu": 425,
+      "area": 180,
       "bedrooms": 3,
-      "bathrooms": 3,
+      "bathrooms": 1,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": false,
+      "features": {
+        "balcony": true,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": false,
+        "box": false,
+        "bedroomCabinets": false,
+        "bathroomCabinets": true,
+        "kitchenCabinets": false,
+        "pool": false,
+        "gym": false,
+        "partyRoom": false,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": false,
+        "accessibleParking": true
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 0.9,
+      "lat": -23.5971114,
+      "lng": -46.6824553,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-709.0437539804608IMG9773.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-286.16543291139885IMG9775.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-501.3121040496712IMG9776.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-232.1480866453337IMG9777.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-921.68101247841IMG9778.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-532.6608255395777IMG9779.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-633.0666900684614IMG9780.jpg",
+          "subtitle": "Sala de Jantar",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-892.625505071713IMG9784.jpg",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-899.5847185703643IMG9783.jpg",
+          "subtitle": "Sala de Jantar",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-873.7180101090379IMG9782.jpg",
+          "subtitle": "Sala de Jantar",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-912.8974788622116IMG9781.jpg",
+          "subtitle": "Sala de Jantar",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895922582-382.8034962877903IMG9785.jpg",
+          "subtitle": "Cozinha",
+          "cover": false
+        }
+      ],
+      "notes": "Casa com 3 quartos na Vila Olímpia para aluguel.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
+    },
+    {
+      "id": "895029689",
+      "title": "QuintoAndar 895029689",
+      "neighborhood": "Vila Nova Conceição",
+      "street": "Rua Rosa Anacleto Fernandes",
+      "url": "https://www.quintoandar.com.br/imovel/895029689/alugar/casa-2-quartos-vila-nova-conceicao-sao-paulo",
+      "rent": 5337,
+      "condo": 0,
+      "iptu": 237,
+      "area": 90,
+      "bedrooms": 2,
+      "bathrooms": 2,
       "parking": 1,
       "acceptsPets": true,
       "furnished": false,
@@ -74,7 +182,7 @@
         "balcony": false,
         "gourmetBalcony": false,
         "privatePool": false,
-        "airConditioning": true,
+        "airConditioning": false,
         "gasShower": true,
         "box": true,
         "bedroomCabinets": true,
@@ -82,7 +190,7 @@
         "kitchenCabinets": true,
         "pool": false,
         "gym": false,
-        "partyRoom": true,
+        "partyRoom": false,
         "gameRoom": false,
         "grill": false,
         "playground": false,
@@ -94,68 +202,284 @@
       "safety": 5,
       "condition": 5,
       "lightNoise": 5,
-      "targetDistanceKm": 1.28,
-      "lat": -23.5820406,
-      "lng": -46.6720599,
+      "targetDistanceKm": 0.45,
+      "lat": -23.592776,
+      "lng": -46.6836443,
       "photos": [
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-413.3118764874122IMGM09140.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-20.021949754984945RuaRosaAnacletoFernandes35casa351.jpg",
           "subtitle": "Sala",
           "cover": true
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-791.305289258917IMGM0968.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-936.530559465241RuaRosaAnacletoFernandes35casa352.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-422.50456704422425IMGM0970.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-120.66915872566986RuaRosaAnacletoFernandes35casa353.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-18.00232641755295IMGM0972.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-638.8643716415949RuaRosaAnacletoFernandes35casa354.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-133.8982049569829IMGM0974.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-119.90575079019416RuaRosaAnacletoFernandes35casa3513.jpg",
+          "subtitle": "Quarto",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-740.5110685690873RuaRosaAnacletoFernandes35casa3514.jpg",
+          "subtitle": "Quarto",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-426.74005087654433RuaRosaAnacletoFernandes35casa3515.jpg",
+          "subtitle": "Quarto",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-956.4180878519114RuaRosaAnacletoFernandes35casa3516.jpg",
+          "subtitle": "Quarto",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-626.8361750411382RuaRosaAnacletoFernandes35casa355.jpg",
+          "subtitle": "Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-105.3912973695531RuaRosaAnacletoFernandes35casa356.jpg",
+          "subtitle": "Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-338.36340136605946RuaRosaAnacletoFernandes35casa357.jpg",
+          "subtitle": "Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895029689-437.4674501100931RuaRosaAnacletoFernandes35casa358.jpg",
+          "subtitle": "Suíte",
+          "cover": false
+        }
+      ],
+      "notes": "Casa com 2 quartos para alugar. Ideal para quem busca conforto e praticidades.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
+    },
+    {
+      "id": "895941150",
+      "title": "QuintoAndar 895941150",
+      "neighborhood": "Vila Olímpia",
+      "street": "Rua Baluarte",
+      "url": "https://www.quintoandar.com.br/imovel/895941150/alugar/apartamento-3-quartos-vila-olimpia-sao-paulo",
+      "rent": 3930,
+      "condo": 1900,
+      "iptu": 350,
+      "area": 85,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": true,
+      "features": {
+        "balcony": false,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": true,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": false,
+        "gym": false,
+        "partyRoom": false,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": false
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.67,
+      "lat": -23.6031604,
+      "lng": -46.6766056,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-831.51775549654911000195435.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-772.38898390948111000195436.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-579.4289218912918IMGM09137.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-156.884972646476831000195440.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-389.9321367560692IMGM0977.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-867.98424001344611000195438.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-481.7709384716663IMGM09138.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-265.429671736895051000195444.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-707.7768760178277IMGM0967.jpg",
-          "subtitle": "Vista Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-608.35514067774341000195445.jpg",
+          "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-424.61650563158383IMGM09136.jpg",
-          "subtitle": "Corredor Quartos",
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-91.191628595702741000195446.jpg",
+          "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-548.4605176080156IMGM0991.jpg",
-          "subtitle": "Lavabo",
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-305.45777930447271000195443.jpg",
+          "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original893287636-958.6085026639677IMGM0993.jpg",
-          "subtitle": "Lavabo",
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-247.6202284209181000195442.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-873.90074994973691000195449.jpg",
+          "subtitle": "Corredor",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-442.45206208452181000195451.jpg",
+          "subtitle": "Corredor",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895941150-603.59645086918341000195493.jpg",
+          "subtitle": "Suíte ",
+          "cover": false
+        }
+      ],
+      "notes": "Apartamento mobiliado de três quartos com closet e animais de estimação permitidos para alugar na Vila Olímpia.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
+    },
+    {
+      "id": "895944534",
+      "title": "QuintoAndar 895944534",
+      "neighborhood": "Vila Olímpia",
+      "street": "Rua Alvorada",
+      "url": "https://www.quintoandar.com.br/imovel/895944534/alugar/apartamento-2-quartos-vila-olimpia-sao-paulo",
+      "rent": 4250,
+      "condo": 1544,
+      "iptu": 105,
+      "area": 74,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": true,
+      "features": {
+        "balcony": false,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": false,
+        "box": false,
+        "bedroomCabinets": false,
+        "bathroomCabinets": false,
+        "kitchenCabinets": false,
+        "pool": false,
+        "gym": false,
+        "partyRoom": false,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": false
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.39,
+      "lat": -23.6014332,
+      "lng": -46.6812863,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-927.1518585197056895944534_14.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-222.27693046395814895944534_11.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-33.50752078589914895944534_7.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-671.6988442482957895944534_8.jpg",
+          "subtitle": "Quarto",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-696.3270064914551895944534_9.jpg",
+          "subtitle": "Quarto",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-33.29852090908814895944534_0.jpg",
+          "subtitle": "Cozinha",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-967.6512959687126895944534_1.jpg",
+          "subtitle": "Cozinha",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-402.3081645924308895944534_2.jpg",
+          "subtitle": "Cozinha",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-7.834458474852646895944534_3.jpg",
+          "subtitle": "Cozinha",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-486.1577835210829895944534_4.jpg",
+          "subtitle": "Quarto",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-137.46092641456852895944534_5.jpg",
+          "subtitle": "Quarto",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944534-855.1899434817217895944534_6.jpg",
+          "subtitle": "Quarto",
           "cover": false
         }
       ],
