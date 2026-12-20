@@ -90368,6 +90368,114 @@
       "notes": "",
       "preferredStreet": false,
       "preferredStreetName": ""
+    },
+    {
+      "id": "892851377",
+      "title": "QuintoAndar 892851377",
+      "neighborhood": "Vila Nova Conceição",
+      "street": "Rua João Lourenço",
+      "url": "https://www.quintoandar.com.br/imovel/892851377/alugar/apartamento-2-quartos-vila-nova-conceicao-sao-paulo",
+      "rent": 4412,
+      "condo": 1254,
+      "iptu": 47,
+      "area": 78,
+      "bedrooms": 2,
+      "bathrooms": 3,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": true,
+      "features": {
+        "balcony": false,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": true,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": true,
+        "gym": true,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": true,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": false
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.08,
+      "lat": -23.5894916,
+      "lng": -46.6715683,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-901.2439950101098IMG1298HDR.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-244.7366133564567IMG1306.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-864.4180144149335IMG1295HDR.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-600.0684845859365IMG1301HDR.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-663.3460155620521IMG1309.jpg",
+          "subtitle": "Detalhe Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-489.4320040233612IMG1307.jpg",
+          "subtitle": "Vista da Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-157.69450171463095IMG1308.jpg",
+          "subtitle": "Vista da Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-514.549912465384IMG1315.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-392.90887879062694IMG1310HDR.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-89.09482244095179IMG1313.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-822.701970090649IMG1314.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original892851377-309.3494761714697IMG1316HDR.jpg",
+          "subtitle": "Suíte 1",
+          "cover": false
+        }
+      ],
+      "notes": "",
+      "preferredStreet": true,
+      "preferredStreetName": "Rua João Lourenço"
     }
   ],
   "weights": {
@@ -90383,5 +90491,5 @@
     "condition": 5,
     "lightNoise": 2
   },
-  "updated_at": "2026-12-20T16:44:13.921Z"
+  "updated_at": "2026-12-20T21:01:45.909Z"
 }
