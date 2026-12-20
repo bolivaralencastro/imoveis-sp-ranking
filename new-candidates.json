@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T03:26:20.741Z",
+  "scraped_at": "2026-12-20T11:31:40.717Z",
   "criteria": {
     "minBedrooms": 2,
     "maxRent": 9000,
@@ -51,7 +51,7 @@
       "Rua Cuba"
     ]
   },
-  "total_candidates_checked": 29,
+  "total_candidates_checked": 5,
   "total_passed": 0,
   "total_failed": 0,
   "homes": [],
