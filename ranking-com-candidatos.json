@@ -91114,6 +91114,114 @@
       "notes": "",
       "preferredStreet": false,
       "preferredStreetName": ""
+    },
+    {
+      "id": "895944531",
+      "title": "QuintoAndar 895944531",
+      "neighborhood": "Itaim Bibi",
+      "street": "Rua Brasília",
+      "url": "https://www.quintoandar.com.br/imovel/895944531/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
+      "rent": 6850,
+      "condo": 2000,
+      "iptu": 125,
+      "area": 70,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "parking": 2,
+      "acceptsPets": true,
+      "furnished": false,
+      "features": {
+        "balcony": true,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": true,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": true,
+        "gym": false,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": true
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.23,
+      "lat": -23.5830932,
+      "lng": -46.6719637,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-454.6676517363133IMG5121.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-998.4059499232554IMG5122.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-119.86187301482498IMG5123.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-851.8829012457348IMG5124.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-854.5223489455349IMG5125.jpg",
+          "subtitle": "Varanda",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-299.95446258866497IMG5126.jpg",
+          "subtitle": "Varanda",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-311.5288432662976IMG5128.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-48.10567980098479IMG5129.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-383.60215722342605IMG5130.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-860.2776440730187IMG5131.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-27.483849025538575IMG5132.jpg",
+          "subtitle": "Quarto Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-585.9368347352813IMG5133.jpg",
+          "subtitle": "Quarto Suíte",
+          "cover": false
+        }
+      ],
+      "notes": "Apartamento para aluguel no Itaim Bibi, com 2 quartos, 1 suíte, varanda e piscina no condomínio.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
     }
   ],
   "weights": {
@@ -91129,5 +91237,5 @@
     "condition": 5,
     "lightNoise": 2
   },
-  "updated_at": "2026-12-21T14:04:19.744Z"
+  "updated_at": "2026-12-22T00:02:45.144Z"
 }

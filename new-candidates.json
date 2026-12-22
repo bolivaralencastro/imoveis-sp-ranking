@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-21T14:04:19.672Z",
+  "scraped_at": "2026-12-22T00:02:45.087Z",
   "criteria": {
     "minBedrooms": 2,
     "maxRent": 9000,
@@ -51,36 +51,36 @@
       "Rua Cuba"
     ]
   },
-  "total_candidates_checked": 31,
-  "total_passed": 2,
+  "total_candidates_checked": 77,
+  "total_passed": 1,
   "total_failed": 0,
   "homes": [
     {
-      "id": "895659046",
-      "title": "QuintoAndar 895659046",
+      "id": "895944531",
+      "title": "QuintoAndar 895944531",
       "neighborhood": "Itaim Bibi",
-      "street": "Rua Leopoldo Couto Magalhães Júnior",
-      "url": "https://www.quintoandar.com.br/imovel/895659046/alugar/apartamento-3-quartos-itaim-bibi-sao-paulo",
-      "rent": 5340,
-      "condo": 2500,
-      "iptu": 417,
-      "area": 90,
-      "bedrooms": 3,
+      "street": "Rua Brasília",
+      "url": "https://www.quintoandar.com.br/imovel/895944531/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
+      "rent": 6850,
+      "condo": 2000,
+      "iptu": 125,
+      "area": 70,
+      "bedrooms": 2,
       "bathrooms": 2,
-      "parking": 1,
+      "parking": 2,
       "acceptsPets": true,
       "furnished": false,
       "features": {
-        "balcony": false,
+        "balcony": true,
         "gourmetBalcony": false,
         "privatePool": false,
         "airConditioning": false,
         "gasShower": true,
-        "box": false,
+        "box": true,
         "bedroomCabinets": true,
-        "bathroomCabinets": false,
+        "bathroomCabinets": true,
         "kitchenCabinets": true,
-        "pool": false,
+        "pool": true,
         "gym": false,
         "partyRoom": true,
         "gameRoom": false,
@@ -94,180 +94,72 @@
       "safety": 5,
       "condition": 5,
       "lightNoise": 5,
-      "targetDistanceKm": 0.39,
-      "lat": -23.5879052,
-      "lng": -46.6785135,
+      "targetDistanceKm": 1.23,
+      "lat": -23.5830932,
+      "lng": -46.6719637,
       "photos": [
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-77.54232811450956IMG1557.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-454.6676517363133IMG5121.jpg",
           "subtitle": "Sala",
           "cover": true
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-449.09926341873654IMG1558.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-998.4059499232554IMG5122.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-405.274898232559IMG1559.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-119.86187301482498IMG5123.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-817.3531814463345IMG1560.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-851.8829012457348IMG5124.jpg",
           "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-836.3180881584393IMG1561.jpg",
-          "subtitle": "Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-854.5223489455349IMG5125.jpg",
+          "subtitle": "Varanda",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-173.68978222935806IMG1562.jpg",
-          "subtitle": "Sala",
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-299.95446258866497IMG5126.jpg",
+          "subtitle": "Varanda",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-300.762564078218IMG1563.jpg",
-          "subtitle": "Corredor",
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-311.5288432662976IMG5128.jpg",
+          "subtitle": "Quarto 1",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-188.67475386814425IMG1564.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-48.10567980098479IMG5129.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-383.60215722342605IMG5130.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-860.2776440730187IMG5131.jpg",
+          "subtitle": "Quarto 1",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-27.483849025538575IMG5132.jpg",
           "subtitle": "Quarto Suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-39.30612948995149IMG1565.jpg",
-          "subtitle": "Quarto Suíte",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-424.28509504155755IMG1566.jpg",
-          "subtitle": "Quarto Suíte",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-419.174637284942IMG1567.jpg",
-          "subtitle": "Quarto Suíte",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895659046-661.5567310619642IMG1568.jpg",
+          "url": "https://www.quintoandar.com.br/img/med/original895944531-585.9368347352813IMG5133.jpg",
           "subtitle": "Quarto Suíte",
           "cover": false
         }
       ],
-      "notes": "Localizado no vibrante bairro do Itaim Bibi, em São Paulo, este apartamento oferece uma combinação perfeita de conforto e conveniência. Com três quartos espaçosos, é uma escolha ideal para famílias ou para quem busca um espaço adicional para home office ou hóspedes. A região é conhecida por sua infraestrutura completa e proximidades com importantes pontos de interesse. A poucos minutos de distância, você encontrará o Hospital Sancta Maggiore, garantindo acesso rápido a serviços de saúde de qualidade. Para os amantes da natureza e atividades ao ar livre, o Parque do Povo é uma excelente opção para caminhadas, piqueniques e exercícios físicos. Além disso, a Praça Pereira Coutinho e a Praça Gastão Vidigal oferecem espaços verdes adicionais para relaxamento e lazer. A localização privilegiada no Itaim Bibi proporciona fácil acesso a uma variedade de restaurantes, lojas e opções de entretenimento, tornando este apartamento uma escolha excepcional para quem deseja viver em uma das áreas mais desejadas de São Paulo. Com tudo isso ao seu redor, este imóvel não é apenas uma residência, mas um convite a um estilo de vida vibrante e dinâmico.",
-      "preferredStreet": false,
-      "preferredStreetName": ""
-    },
-    {
-      "id": "895922507",
-      "title": "QuintoAndar 895922507",
-      "neighborhood": "Vila Nova Conceição",
-      "street": "Rua Professor Atílio Innocenti",
-      "url": "https://www.quintoandar.com.br/imovel/895922507/alugar/apartamento-2-quartos-vila-nova-conceicao-sao-paulo",
-      "rent": 6000,
-      "condo": 1400,
-      "iptu": 350,
-      "area": 55,
-      "bedrooms": 2,
-      "bathrooms": 1,
-      "parking": 1,
-      "acceptsPets": true,
-      "furnished": true,
-      "features": {
-        "balcony": true,
-        "gourmetBalcony": false,
-        "privatePool": false,
-        "airConditioning": true,
-        "gasShower": false,
-        "box": true,
-        "bedroomCabinets": false,
-        "bathroomCabinets": false,
-        "kitchenCabinets": false,
-        "pool": true,
-        "gym": true,
-        "partyRoom": true,
-        "gameRoom": false,
-        "grill": false,
-        "playground": false,
-        "sauna": true,
-        "doorman24h": true,
-        "accessibleParking": false
-      },
-      "transit": 5,
-      "safety": 5,
-      "condition": 5,
-      "lightNoise": 5,
-      "targetDistanceKm": 0.8,
-      "lat": -23.5953585,
-      "lng": -46.6784564,
-      "photos": [
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-938.181752663798982471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-efc611bd-b917-44d6-8737-639786b67e28.jpeg",
-          "subtitle": "",
-          "cover": true
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-320.579061679598982471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-f5e9cbb9-670f-45a4-ba7f-53e7bbc7a19a.jpeg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-796.843182559984982471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-e39e21b0-7e5a-4cff-aab8-1523b7b6a6d4.jpeg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-310.7900119799843482471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-b6e0cab8-edd4-4a0f-a6f0-f0210bf3f531.jpeg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-28.2629635565235882471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-0988e143-0417-44ee-bfa6-1071152fddfb.jpeg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-126.4206249644036482471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-9428a658-79e1-46dd-a4a9-14acb080e8de.jpeg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-169.5998868267556482471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-1f7094e2-b628-4a60-99b7-6aefec3f7b01.jpeg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-243.2658139829869782471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-63f29197-7234-47b6-b072-80c457b67225.jpeg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-920.601541527984382471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-a9ddcb98-96d5-4ab1-aa61-6d9d7faec7de.jpeg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-915.759473838003582471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-2d1c4303-93fa-4017-a91c-a8159b68fc21.jpeg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-966.183295947660182471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-12295fb9-6e2a-4a01-94b4-b55c3fbf3c5c.jpeg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895922507-631.282746983691982471b87-5854-4586-8ad8-6cc7bbea5b47-LEAD3P-7ef2a92d-f229-4e52-80fe-795d3fbb62eb.jpeg",
-          "subtitle": "",
-          "cover": false
-        }
-      ],
-      "notes": "",
+      "notes": "Apartamento para aluguel no Itaim Bibi, com 2 quartos, 1 suíte, varanda e piscina no condomínio.",
       "preferredStreet": false,
       "preferredStreetName": ""
     }
