@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T18:42:04.801Z",
+  "scraped_at": "2026-12-23T04:37:06.946Z",
   "criteria": {
     "minBedrooms": 2,
     "maxRent": 9000,
@@ -51,118 +51,9 @@
       "Rua Cuba"
     ]
   },
-  "total_candidates_checked": 35,
-  "total_passed": 1,
+  "total_candidates_checked": 57,
+  "total_passed": 0,
   "total_failed": 0,
-  "homes": [
-    {
-      "id": "895942581",
-      "title": "QuintoAndar 895942581",
-      "neighborhood": "Vila Nova Conceição",
-      "street": "Rua Silva Correia",
-      "url": "https://www.quintoandar.com.br/imovel/895942581/alugar/apartamento-2-quartos-vila-nova-conceicao-sao-paulo",
-      "rent": 5810,
-      "condo": 1200,
-      "iptu": 354,
-      "area": 69,
-      "bedrooms": 2,
-      "bathrooms": 1,
-      "parking": 1,
-      "acceptsPets": true,
-      "furnished": false,
-      "features": {
-        "balcony": false,
-        "gourmetBalcony": false,
-        "privatePool": false,
-        "airConditioning": false,
-        "gasShower": false,
-        "box": true,
-        "bedroomCabinets": true,
-        "bathroomCabinets": true,
-        "kitchenCabinets": true,
-        "pool": false,
-        "gym": false,
-        "partyRoom": true,
-        "gameRoom": false,
-        "grill": false,
-        "playground": false,
-        "sauna": false,
-        "doorman24h": true,
-        "accessibleParking": false
-      },
-      "transit": 5,
-      "safety": 5,
-      "condition": 5,
-      "lightNoise": 5,
-      "targetDistanceKm": 0.74,
-      "lat": -23.5942766,
-      "lng": -46.6776563,
-      "photos": [
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-720.9096443834843IMG1174.jpg",
-          "subtitle": "",
-          "cover": true
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-230.36012971000608IMG1176.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-676.1197050386368IMG1179.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-95.85444849578784IMG1180.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-926.5709626503179IMG1181.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-189.6322473743891IMG1182.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-515.6990185383005IMG1183.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-661.5727072956138IMG1184.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-529.6926577481718IMG1186.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-55.77079733810486IMG1187.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-542.2585013762354IMG1188.jpg",
-          "subtitle": "",
-          "cover": false
-        },
-        {
-          "url": "https://www.quintoandar.com.br/img/med/original895942581-484.70713397131294IMG1189.jpg",
-          "subtitle": "",
-          "cover": false
-        }
-      ],
-      "notes": "Apartamento com 2 quartos nas proximidades do Insper, uma universidade.",
-      "preferredStreet": false,
-      "preferredStreetName": ""
-    }
-  ],
+  "homes": [],
   "failed_ids": []
 }
