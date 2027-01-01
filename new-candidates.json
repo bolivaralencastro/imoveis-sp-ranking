@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-31T23:05:45.055Z",
+  "scraped_at": "2027-01-01T05:06:10.596Z",
   "criteria": {
     "minBedrooms": 2,
     "maxRent": 9000,
@@ -51,9 +51,118 @@
       "Rua Cuba"
     ]
   },
-  "total_candidates_checked": 26,
-  "total_passed": 0,
+  "total_candidates_checked": 7,
+  "total_passed": 1,
   "total_failed": 0,
-  "homes": [],
+  "homes": [
+    {
+      "id": "893398844",
+      "title": "QuintoAndar 893398844",
+      "neighborhood": "Itaim Bibi",
+      "street": "Rua Itacema",
+      "url": "https://www.quintoandar.com.br/imovel/893398844/alugar/apartamento-3-quartos-itaim-bibi-sao-paulo",
+      "rent": 5133,
+      "condo": 1335,
+      "iptu": 264,
+      "area": 88,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": false,
+      "features": {
+        "balcony": true,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": false,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": false,
+        "kitchenCabinets": true,
+        "pool": false,
+        "gym": false,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": false
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1.35,
+      "lat": -23.5796162,
+      "lng": -46.6736342,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-515.8635687599918IMGM10177.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-913.1291687398376IMGM10178.jpg",
+          "subtitle": "Vista Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-262.89159046774233IMGM10180.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-704.2807071978524IMGM10181.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-528.7478433691IMGM10182.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-723.3447580167604IMGM10184.jpg",
+          "subtitle": "Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-172.6947348896748IMGM10185.jpg",
+          "subtitle": "Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-729.6388276576782IMGM10186.jpg",
+          "subtitle": "Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-53.47813720262295IMGM10187.jpg",
+          "subtitle": "Vista Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-742.3973343220396IMGM10189.jpg",
+          "subtitle": "Banheiro Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-113.68121512046481IMGM10191.jpg",
+          "subtitle": "Banheiro Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893398844-850.0169285966713IMGM10192.jpg",
+          "subtitle": "Banheiro Suíte",
+          "cover": false
+        }
+      ],
+      "notes": "",
+      "preferredStreet": false,
+      "preferredStreetName": ""
+    }
+  ],
   "failed_ids": []
 }
