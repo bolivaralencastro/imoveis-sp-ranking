@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-02T04:39:07.463Z",
+  "scraped_at": "2027-01-02T12:56:37.034Z",
   "criteria": {
     "minBedrooms": 2,
     "maxRent": 9000,
@@ -56,22 +56,22 @@
   "total_failed": 0,
   "homes": [
     {
-      "id": "895933127",
-      "title": "QuintoAndar 895933127",
+      "id": "893103731",
+      "title": "QuintoAndar 893103731",
       "neighborhood": "Itaim Bibi",
-      "street": "Rua Doutor Sodré",
-      "url": "https://www.quintoandar.com.br/imovel/895933127/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
-      "rent": 5600,
-      "condo": 1500,
-      "iptu": 388,
-      "area": 70,
-      "bedrooms": 2,
+      "street": "Rua Pedroso Alvarenga",
+      "url": "https://www.quintoandar.com.br/imovel/893103731/alugar/apartamento-3-quartos-itaim-bibi-sao-paulo",
+      "rent": 5956,
+      "condo": 1170,
+      "iptu": 379,
+      "area": 105,
+      "bedrooms": 3,
       "bathrooms": 2,
-      "parking": 2,
+      "parking": 1,
       "acceptsPets": true,
-      "furnished": false,
+      "furnished": true,
       "features": {
-        "balcony": true,
+        "balcony": false,
         "gourmetBalcony": false,
         "privatePool": false,
         "airConditioning": false,
@@ -80,86 +80,86 @@
         "bedroomCabinets": true,
         "bathroomCabinets": true,
         "kitchenCabinets": true,
-        "pool": true,
-        "gym": true,
+        "pool": false,
+        "gym": false,
         "partyRoom": true,
         "gameRoom": false,
         "grill": false,
-        "playground": true,
-        "sauna": true,
+        "playground": false,
+        "sauna": false,
         "doorman24h": true,
-        "accessibleParking": true
+        "accessibleParking": false
       },
       "transit": 5,
       "safety": 5,
       "condition": 5,
       "lightNoise": 5,
-      "targetDistanceKm": 0.82,
-      "lat": -23.5919392,
-      "lng": -46.6747228,
+      "targetDistanceKm": 1,
+      "lat": -23.5816107,
+      "lng": -46.676454,
       "photos": [
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-475.78425326062035IMG8578.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-930.4544150963243IMG4646.jpg",
+          "subtitle": "Sala",
           "cover": true
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-740.5582700339354IMG8579.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-568.84425722031IMG4647.jpg",
+          "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-404.5472586574059IMG8581.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-412.8846387977231IMG4649.jpg",
+          "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-788.187316848494IMG8582.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-803.749443377626IMG4648.jpg",
+          "subtitle": "Sala",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-796.3969706535895IMG8583.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-64.12131066067495IMG4651.jpg",
+          "subtitle": "Suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-834.076649053386IMG8584.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-674.3677735967882IMG4652.jpg",
+          "subtitle": "Suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-359.64329383820416IMG8585.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-156.04445162816938IMG4653.jpg",
+          "subtitle": "Suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-614.0201002584864IMG8586.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-614.9711668401644IMG4655.jpg",
+          "subtitle": "Banheiro da suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-855.1381035180932IMG8589.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-227.63332883712596IMG4657.jpg",
+          "subtitle": "Banheiro da suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-769.8782992912372IMG8591.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-915.4706637845543IMG4659.jpg",
+          "subtitle": "Banheiro da suíte",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-653.367732422131IMG8592.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-586.9509232012646IMG4660.jpg",
+          "subtitle": "Segundo dormitório",
           "cover": false
         },
         {
-          "url": "https://www.quintoandar.com.br/img/med/original895933127-725.652987514393IMG8594.JPG",
-          "subtitle": "",
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-960.0600062299759IMG4661.jpg",
+          "subtitle": "Segundo dormitório",
           "cover": false
         }
       ],
-      "notes": "Apartamento de dois quartos no Itaim Bibi para alugar, com piscina no condomínio.",
+      "notes": "",
       "preferredStreet": false,
       "preferredStreetName": ""
     }

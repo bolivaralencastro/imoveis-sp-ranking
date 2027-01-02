@@ -93922,6 +93922,114 @@
       "notes": "Apartamento de dois quartos no Itaim Bibi para alugar, com piscina no condomínio.",
       "preferredStreet": false,
       "preferredStreetName": ""
+    },
+    {
+      "id": "893103731",
+      "title": "QuintoAndar 893103731",
+      "neighborhood": "Itaim Bibi",
+      "street": "Rua Pedroso Alvarenga",
+      "url": "https://www.quintoandar.com.br/imovel/893103731/alugar/apartamento-3-quartos-itaim-bibi-sao-paulo",
+      "rent": 5956,
+      "condo": 1170,
+      "iptu": 379,
+      "area": 105,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "parking": 1,
+      "acceptsPets": true,
+      "furnished": true,
+      "features": {
+        "balcony": false,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": true,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": false,
+        "gym": false,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": false,
+        "sauna": false,
+        "doorman24h": true,
+        "accessibleParking": false
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 1,
+      "lat": -23.5816107,
+      "lng": -46.676454,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-930.4544150963243IMG4646.jpg",
+          "subtitle": "Sala",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-568.84425722031IMG4647.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-412.8846387977231IMG4649.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-803.749443377626IMG4648.jpg",
+          "subtitle": "Sala",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-64.12131066067495IMG4651.jpg",
+          "subtitle": "Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-674.3677735967882IMG4652.jpg",
+          "subtitle": "Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-156.04445162816938IMG4653.jpg",
+          "subtitle": "Suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-614.9711668401644IMG4655.jpg",
+          "subtitle": "Banheiro da suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-227.63332883712596IMG4657.jpg",
+          "subtitle": "Banheiro da suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-915.4706637845543IMG4659.jpg",
+          "subtitle": "Banheiro da suíte",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-586.9509232012646IMG4660.jpg",
+          "subtitle": "Segundo dormitório",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original893103731-960.0600062299759IMG4661.jpg",
+          "subtitle": "Segundo dormitório",
+          "cover": false
+        }
+      ],
+      "notes": "",
+      "preferredStreet": false,
+      "preferredStreetName": ""
     }
   ],
   "weights": {
@@ -93937,5 +94045,5 @@
     "condition": 5,
     "lightNoise": 2
   },
-  "updated_at": "2027-01-02T04:39:07.524Z"
+  "updated_at": "2027-01-02T12:56:37.114Z"
 }
