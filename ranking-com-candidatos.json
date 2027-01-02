@@ -93814,6 +93814,114 @@
       "notes": "Apartamento para alugar com 2 quartos, sendo 1 suíte.",
       "preferredStreet": false,
       "preferredStreetName": ""
+    },
+    {
+      "id": "895933127",
+      "title": "QuintoAndar 895933127",
+      "neighborhood": "Itaim Bibi",
+      "street": "Rua Doutor Sodré",
+      "url": "https://www.quintoandar.com.br/imovel/895933127/alugar/apartamento-2-quartos-itaim-bibi-sao-paulo",
+      "rent": 5600,
+      "condo": 1500,
+      "iptu": 388,
+      "area": 70,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "parking": 2,
+      "acceptsPets": true,
+      "furnished": false,
+      "features": {
+        "balcony": true,
+        "gourmetBalcony": false,
+        "privatePool": false,
+        "airConditioning": false,
+        "gasShower": true,
+        "box": true,
+        "bedroomCabinets": true,
+        "bathroomCabinets": true,
+        "kitchenCabinets": true,
+        "pool": true,
+        "gym": true,
+        "partyRoom": true,
+        "gameRoom": false,
+        "grill": false,
+        "playground": true,
+        "sauna": true,
+        "doorman24h": true,
+        "accessibleParking": true
+      },
+      "transit": 5,
+      "safety": 5,
+      "condition": 5,
+      "lightNoise": 5,
+      "targetDistanceKm": 0.82,
+      "lat": -23.5919392,
+      "lng": -46.6747228,
+      "photos": [
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-475.78425326062035IMG8578.JPG",
+          "subtitle": "",
+          "cover": true
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-740.5582700339354IMG8579.JPG",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-404.5472586574059IMG8581.JPG",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-788.187316848494IMG8582.JPG",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-796.3969706535895IMG8583.JPG",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-834.076649053386IMG8584.JPG",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-359.64329383820416IMG8585.JPG",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-614.0201002584864IMG8586.JPG",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-855.1381035180932IMG8589.JPG",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-769.8782992912372IMG8591.JPG",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-653.367732422131IMG8592.JPG",
+          "subtitle": "",
+          "cover": false
+        },
+        {
+          "url": "https://www.quintoandar.com.br/img/med/original895933127-725.652987514393IMG8594.JPG",
+          "subtitle": "",
+          "cover": false
+        }
+      ],
+      "notes": "Apartamento de dois quartos no Itaim Bibi para alugar, com piscina no condomínio.",
+      "preferredStreet": false,
+      "preferredStreetName": ""
     }
   ],
   "weights": {
@@ -93829,5 +93937,5 @@
     "condition": 5,
     "lightNoise": 2
   },
-  "updated_at": "2027-01-01T23:12:56.561Z"
+  "updated_at": "2027-01-02T04:39:07.524Z"
 }
